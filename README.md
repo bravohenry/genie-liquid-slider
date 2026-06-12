@@ -1,10 +1,12 @@
-# Genie Liquid Slider — 1:1 Replica
+# z1han — Liquid Slider
 
-A faithful recreation of the liquid-lens slider from **[Genie](https://liquid-g-slider.netlify.app/)**'s landing page — the full-screen "liquid glass" refraction effect where cards melt, stretch, and disperse into rainbow fringes as they pass through the viewport edges.
+**Live: [bravohenry.github.io/genie-liquid-slider](https://bravohenry.github.io/genie-liquid-slider/)**
 
-![Replica preview](preview.png)
+A liquid-lens slider under the **z1han** brand — the full-screen "liquid glass" refraction effect where cards melt, stretch, and disperse into rainbow fringes as they pass through the viewport edges.
 
-> Replica of the original Genie app landing page. All images, fonts, and copy belong to their original creators — this repo exists purely for studying the rendering technique.
+![Preview](preview.png)
+
+> The rendering technique is a 1:1 replica of **[Genie](https://liquid-g-slider.netlify.app/)**'s landing page, recovered via its published source map. Images and fonts belong to their original creators — this repo exists for studying the technique.
 
 ## Run
 
